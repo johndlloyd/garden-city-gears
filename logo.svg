@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mountain backdrop representing Montana -->
+  <path d="M20 120 L50 80 L80 100 L110 70 L140 90 L180 120 Z" fill="#4A5568" opacity="0.3"/>
+
+  <!-- Main gear -->
+  <g transform="translate(100, 100)">
+    <!-- Outer gear teeth -->
+    <path d="M 0,-45 L 8,-42 L 10,-50 L 12,-42 L 20,-45 L 18,-37 L 26,-34 L 22,-28 L 28,-22 L 22,-18 L 26,-10 L 18,-7 L 20,0 L 12,2 L 10,10 L 8,2 L 0,5 L 2,-3 L -6,0 L -4,-8 L -12,-6 L -10,-14 L -18,-12 L -16,-20 L -22,-18 L -20,-26 L -26,-24 L -22,-30 L -28,-28 L -24,-34 L -28,-36 L -22,-38 L -20,-44 L -12,-42 L -10,-50 L -4,-48 L 0,-45 Z"
+          fill="#E53E3E" stroke="#C53030" stroke-width="2"/>
+
+    <!-- Inner gear circle -->
+    <circle cx="0" cy="0" r="30" fill="#E53E3E" stroke="#C53030" stroke-width="2"/>
+
+    <!-- Center hub -->
+    <circle cx="0" cy="0" r="15" fill="#2D3748" stroke="#1A202C" stroke-width="2"/>
+
+    <!-- Wrench overlay -->
+    <g transform="rotate(-30)">
+      <rect x="-3" y="-25" width="6" height="35" fill="#F7FAFC" opacity="0.9"/>
+      <circle cx="0" cy="-25" r="6" fill="none" stroke="#F7FAFC" stroke-width="2.5" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- Text -->
+  <text x="100" y="170" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2D3748" text-anchor="middle">
+    GARDEN CITY
+  </text>
+  <text x="100" y="190" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#E53E3E" text-anchor="middle">
+    GEARS
+  </text>
+</svg>

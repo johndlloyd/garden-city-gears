@@ -1,0 +1,6 @@
+# Documentation files (not needed for deployment)
+*.md
+
+# System files
+.DS_Store
+Thumbs.db
